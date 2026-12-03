@@ -1,7 +1,7 @@
 # ----------------------------------------
 # Stage 1: Build / Download MediathekView
 # ----------------------------------------
-FROM debian:13.7-slim@sha256:a29215f6a35e51e22adffa17f89e9d2ef06214e64a2bad10d765c46aea49f11f AS builder
+FROM debian:13.8-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS builder
 
 # ----------------------------------------
 # Build-Argument
@@ -48,7 +48,7 @@ RUN mkdir -p /opt/MediathekView \
 # ----------------------------------------
 # Stage 2: Runtime
 # ----------------------------------------
-FROM jlesage/baseimage-gui:debian-13-v4.14.0@sha256:887c603e603eb14f9dc18a0d8076b465a38504da0b57317c1fb402f3bc7ebd05
+FROM jlesage/baseimage-gui:debian-13-v4.15.1@sha256:8ad845b08c78483a6cc24cbfee8db55576bd6988f9fb6bbb6a99dbec8cefa641
 
 # Build-Argument
 ARG APP_VERSION
